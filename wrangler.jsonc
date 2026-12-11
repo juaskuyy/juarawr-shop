@@ -4,6 +4,6 @@
   "compatibility_date": "2025-06-01",
   "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*", "/img/*"] },
   "d1_databases": [
-    { "binding": "DB", "database_name": "juarawr-shop", "database_id": "GANTI_DENGAN_DATABASE_ID_D1_ANDA" }
+    { "binding": "DB", "database_name": "juarawr-shop", "database_id": "3a5d4962-da1c-4d25-b394-d5ade24dfe27" }
   ]
 }
